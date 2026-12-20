@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+title: "Cybernetic Quantum Gauge Spacetime (CQGS): A Systems-Theoretic Approach to Emergent Gravity and Micro–Macro Unification"
+message: "If you use this software, mathematical framework, or preprint in your research, please cite it using the metadata from this file."
+type: software
+authors:
+  - given-names: "Daniel-Jose"
+    family-names: "Gomez Ponce"
+    affiliation: "Independent Systems-Theoretic Research (Focus: Emergence & Spacetime)"
+doi: "10.5281/zenodo.25403047"
+url: "https://doi.org/10.5281/zenodo.25403047"
+version: "2.0"
+date-released: "2026-12-20"
+license: "MIT"
+keywords:
+  - "Emergent Spacetime"
+  - "Quantum Gravity"
+  - "Causal Sets"
+  - "Ollivier-Ricci Curvature"
+  - "Lattice Gauge Theory"
+  - "Gauge Invariance"
+  - "Cybernetics"
+  - "Free Energy Principle"
+  - "Singularity-Free Black Holes"
+  - "Entanglement Monogamy"
+  - "Gamma-Ray Bursts"
+  - "Simplicial Physics-Informed Neural Networks"
+abstract: >-
+  Cybernetic Quantum Gauge Spacetime (CQGS) is a computational synthesis framework
+  integrating discrete quantum gravity (Causal Sets, Emergent Spacetime, Ollivier-Ricci
+  curvature) and gauge-covariant U(1) lattice gauge theory (Wilson loops) with cybernetic
+  homeostasis, Markov blankets, and the Free Energy Principle. Version 2.0
+  (02_cybernetic_quantum_spacetime_v2.py) provides non-circular 3D point-mass geodesic
+  contraction simulations (N = 216), singularity-free black hole core saturation under
+  entanglement monogamy bounds (C_max = 1.5), U(1) gauge-invariance verification,
+  Fermi-LAT/LHAASO gamma-ray burst dispersion calibration with bootstrap PairView
+  estimation, and a 2-simplex Physics-Informed Neural Network (SimplicialSpacetimePINN).
+preferred-citation:
+  type: article
+  authors:
+    - given-names: "Daniel-Jose"
+      family-names: "Gomez Ponce"
+  title: "Cybernetic Quantum Gauge Spacetime: A Systems-Theoretic Approach to Emergent Gravity and Micro–Macro Unification"
+  year: 2026
+  month: 12
+  doi: "10.5281/zenodo.25403047"
+  url: "https://doi.org/10.5281/zenodo.25403047"

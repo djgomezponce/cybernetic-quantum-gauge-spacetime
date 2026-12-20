@@ -1,0 +1,49 @@
+MIT License (Source Code) & Creative Commons Attribution 4.0 International (Documentation & Preprint)
+
+Copyright (c) 2026 Daniel-Jose Gomez Ponce
+
+================================================================================
+PART I: MIT LICENSE (Applies to all software, scripts, and simulation code,
+including 02_cybernetic_quantum_spacetime_v2.py)
+================================================================================
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+================================================================================
+PART II: CREATIVE COMMONS ATTRIBUTION 4.0 INTERNATIONAL (CC BY 4.0)
+(Applies to the scientific preprint, PDF documentation, figures, and text)
+================================================================================
+
+The written preprint, PDF documentation, figures, and text in this repository
+are licensed under the Creative Commons Attribution 4.0 International License
+(CC BY 4.0).
+
+You are free to:
+  - Share: copy and redistribute the material in any medium or format for any
+    purpose, even commercially.
+  - Adapt: remix, transform, and build upon the material for any purpose,
+    even commercially.
+
+Under the following terms:
+  - Attribution: You must give appropriate credit (Daniel-Jose Gomez Ponce,
+    DOI: 10.5281/zenodo.25403047), provide a link to the license, and indicate
+    if changes were made. You may do so in any reasonable manner, but not in
+    any way that suggests the licensor endorses you or your use.
+
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode

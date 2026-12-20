@@ -1,0 +1,13 @@
+# Cybernetic Quantum Gauge Spacetime (CQGS) — Version 2.0
+# Reference Script: 02_cybernetic_quantum_spacetime_v2.py (Python 3.9+)
+
+# Core scientific computing dependencies (required for Modules 1, 2a, 2b, and 3)
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Plotting & figure generation (for reproducing publication figures)
+matplotlib>=3.7.0
+
+# Optional dependencies (Module 4 Simplicial-PINN & Module 3 Fermi-LAT FITS parsing)
+torch>=2.0.0
+astropy>=5.2.0
